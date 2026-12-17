@@ -1,0 +1,38 @@
+name: Anime Phonk Reel Generator
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 13 * * *'  # 6:30 PM IST daily
+
+jobs:
+  generate-reel:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pillow imageio_ffmpeg
+          
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          
+      - name: Generate reel
+        run: python3 generate_reel.py
+        
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: output-reel
+          path: output_reel.mp4

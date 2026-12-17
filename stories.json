@@ -1,0 +1,52 @@
+{
+  "story1": {
+    "title": "The Trap of Validation",
+    "hook": "You're addicted to being seen, not being real.",
+    "lines": [
+      {"text": "Every like is a chain you forge yourself.", "start": 0, "duration": 3.5},
+      {"text": "Your silence speaks louder than your posts.", "start": 3.5, "duration": 3.5},
+      {"text": "Stop performing. Start living.", "start": 7, "duration": 3}
+    ],
+    "cta": "What are you hiding from the world?"
+  },
+  "story2": {
+    "title": "The Ghost in the Mirror",
+    "hook": "The person you project isn't who you are.",
+    "lines": [
+      {"text": "You built a castle of images, now live in it alone.", "start": 0, "duration": 3.5},
+      {"text": "Realness is risky, but anonymity is fatal.", "start": 3.5, "duration": 3.5},
+      {"text": "Drop the mask. Find yourself.", "start": 7, "duration": 3}
+    ],
+    "cta": "Who would you be if no one was watching?"
+  },
+  "story3": {
+    "title": "The Cost of Envy",
+    "hook": "Envy is the thief of your peace.",
+    "lines": [
+      {"text": "You covet their highlight reel, not their life.", "start": 0, "duration": 3.5},
+      {"text": "Every jealous thought erodes your own light.", "start": 3.5, "duration": 3.5},
+      {"text": "Be the architect of your own destiny.", "start": 7, "duration": 3}
+    ],
+    "cta": "What's one thing you have that they don't?"
+  },
+  "story4": {
+    "title": "The Quiet Manipulation",
+    "hook": "You're being played and don't realize it.",
+    "lines": [
+      {"text": "People smile to control what you feel.", "start": 0, "duration": 3.5},
+      {"text": "Kindness used as a weapon is still violence.", "start": 3.5, "duration": 3.5},
+      {"text": "Trust your gut, not the performance.", "start": 7, "duration": 3}
+    ],
+    "cta": "Who is really benefiting from your trust?"
+  },
+  "story5": {
+    "title": "The Empty Trophy",
+    "hook": "Success without purpose is just noise.",
+    "lines": [
+      {"text": "They praise your wins, but not your wounds.", "start": 0, "duration": 3.5},
+      {"text": "A hollow victory feeds no soul.", "start": 3.5, "duration": 3.5},
+      {"text": "Find meaning, not just metrics.", "start": 7, "duration": 3}
+    ],
+    "cta": "What would you do if no one gave you a trophy?"
+  }
+}
